@@ -220,7 +220,7 @@ components:
 - [x] API client generator (axios-based)
 - [x] React Query hook generator (queries + mutations)
 - [x] CLI: `sync-patterns generate <spec> --output <dir>`
-- [x] Tested against DealBrain API (30 endpoints, 39 schemas)
+- [x] Tested against an internal app's API (30 endpoints, 39 schemas)
 
 **Backend-Patterns Changes:** (Not started)
 - [x] Design spec complete ([SYNC-001](specs/SYNC-001-backend-patterns-integration.md))
