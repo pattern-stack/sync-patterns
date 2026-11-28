@@ -441,7 +441,7 @@ export async function getRxDatabase(): Promise<AppDatabase> {
 
 async function initDatabase(): Promise<AppDatabase> {
   const db = await createRxDatabase({
-    name: 'dealbrain',
+    name: 'app',
     storage: getRxStorageDexie(),
     multiInstance: true,
     eventReduce: true,
